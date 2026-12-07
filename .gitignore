@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+
+/data/artigos/
+
+# Contexto local da biblioteca para agentes/LLMs (não versionado)
+.stnotes/
+
